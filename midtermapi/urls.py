@@ -1,0 +1,9 @@
+# midtermapi/urls.py - This is correct!
+
+from django.contrib import admin
+from django.urls import path, include
+
+urlpatterns = [
+    path('admin/', admin.site.urls),
+    path('api/', include('studentapi.urls')), # All /api/ traffic goes to your app
+]
